@@ -35,8 +35,8 @@ Langjährige Erfahrung in **Fullstack-Entwicklung, Datenbanken und IT-Consulting
 </details>
 
 ## 📌 Kontakt
-- 🌐 Website: https://jg-webdesign.de  
-- 💼 LinkedIn: https://www.linkedin.com/in/johannes-gamperl-7b29689b/  
+- 🌐 Website:  https://gamperl.ai
+- 💼 LinkedIn: [https://www.linkedin.com/in/johannes-gamperl-7b29689b/](https://www.linkedin.com/in/johannes-gamperl-ai/)  
 
 ## 🌍 Short Profile
 
