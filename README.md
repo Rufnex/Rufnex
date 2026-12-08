@@ -36,7 +36,7 @@ Langjährige Erfahrung in **Fullstack-Entwicklung, Datenbanken und IT-Consulting
 
 ## 📌 Kontakt
 - 🌐 Website:  https://gamperl.ai
-- 💼 LinkedIn: [https://www.linkedin.com/in/johannes-gamperl-7b29689b/](https://www.linkedin.com/in/johannes-gamperl-ai/)  
+- 💼 LinkedIn: https://www.linkedin.com/in/johannes-gamperl-ai/
 
 ## 🌍 Short Profile
 
